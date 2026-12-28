@@ -229,9 +229,9 @@ Aplikasi web minigame interaktif 4-tahap untuk pos studi kasus mahasiswa baru In
 ### Contribution Activity Matrix
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vinxy-id/Vinxy-id/output/github-contribution-grid-snake-dark.svg?v=2" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vinxy-id/Vinxy-id/output/github-contribution-grid-snake.svg?v=2" />
-  <img width="100%" alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/Vinxy-id/Vinxy-id/output/github-contribution-grid-snake-dark.svg?v=2" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Vinxy-id/Vinxy-id/output/github-snake-green-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Vinxy-id/Vinxy-id/output/github-snake-green-light.svg" />
+  <img width="100%" alt="GitHub Contribution Grid Snake Animation" src="https://raw.githubusercontent.com/Vinxy-id/Vinxy-id/output/github-snake-green-dark.svg" />
 </picture>
 
 <br/>
